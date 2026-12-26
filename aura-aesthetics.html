@@ -1,0 +1,1575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Aesthetics | Luxury Medical Spa in Miami</title>
+  <meta name="description" content="Aura Aesthetics is a luxury medical spa in Miami's Brickell neighborhood. Bespoke Botox & Dysport, dermal fillers, and microneedling performed by board-certified experts." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%2323211F'/%3E%3Ccircle cx='24' cy='24' r='15' fill='none' stroke='%23C9A96E' stroke-width='1.5'/%3E%3Ccircle cx='24' cy='19' r='2.6' fill='%23C9A96E'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: { DEFAULT: '#FAF6EF', 50: '#FDFBF7', 100: '#FAF6EF', 200: '#F3ECE0', 300: '#E8DDC8' },
+            gold: { light: '#E3CFA4', DEFAULT: '#C9A96E', dark: '#A98A52' },
+            charcoal: { DEFAULT: '#23211F', light: '#3A3734', soft: '#6B655E', deep: '#1A1817' }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Jost', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+    document.documentElement.classList.add('js');
+  </script>
+
+  <style>
+    :root {
+      --cream: #FAF6EF;
+      --gold: #C9A96E;
+      --gold-dark: #A98A52;
+      --charcoal: #23211F;
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+    body { background-color: var(--cream); color: var(--charcoal); overflow-x: hidden; }
+    ::selection { background: rgba(201, 169, 110, .35); color: var(--charcoal); }
+
+    /* ---------- Navigation ---------- */
+    #siteHeader { --nav-fg: #FAF6EF; --nav-muted: rgba(250, 246, 239, .72); }
+    #siteHeader.scrolled {
+      --nav-fg: #23211F;
+      --nav-muted: rgba(35, 33, 31, .62);
+      background: rgba(250, 246, 239, .93);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(201, 169, 110, .28);
+    }
+    #siteHeader.menu-open {
+      --nav-fg: #FAF6EF;
+      --nav-muted: rgba(250, 246, 239, .72);
+      background: transparent;
+      backdrop-filter: none;
+      border-bottom-color: transparent;
+    }
+    .nav-fg { color: var(--nav-fg); }
+    .nav-link {
+      color: var(--nav-muted);
+      font-size: .72rem;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      position: relative;
+      transition: color .3s ease;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -7px;
+      width: 100%;
+      height: 1px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform .5s cubic-bezier(.65, 0, .35, 1);
+    }
+    .nav-link:hover { color: var(--nav-fg); }
+    .nav-link:hover::after { transform: scaleX(1); transform-origin: left; }
+
+    /* ---------- Buttons ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .65rem;
+      font-size: .72rem;
+      font-weight: 500;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      padding: 1.1rem 2.1rem;
+      transition: transform .45s cubic-bezier(.65, 0, .35, 1), box-shadow .45s ease, filter .3s ease, background-color .3s ease, color .3s ease, border-color .3s ease;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .btn-gold { background: linear-gradient(135deg, #DFC898 0%, #C9A96E 48%, #B7955A 100%); color: #23211F; }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 20px 42px -18px rgba(201, 169, 110, .95); filter: brightness(1.05); }
+    .btn-gold:active { transform: translateY(0); }
+    .btn-outline-light { border: 1px solid rgba(250, 246, 239, .55); color: #FAF6EF; }
+    .btn-outline-light:hover { background: #FAF6EF; color: #23211F; border-color: #FAF6EF; transform: translateY(-2px); }
+    .btn-dark { background: #23211F; color: #FAF6EF; }
+    .btn-dark:hover { background: #3A3734; transform: translateY(-2px); box-shadow: 0 20px 40px -20px rgba(35, 33, 31, .7); }
+
+    /* ---------- Eyebrows & labels ---------- */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .9rem;
+      font-size: .7rem;
+      font-weight: 500;
+      letter-spacing: .34em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+    }
+    .eyebrow::before { content: ''; width: 2.5rem; height: 1px; background: var(--gold); }
+    .eyebrow-light { color: #E3CFA4; }
+    .label { font-size: .62rem; letter-spacing: .26em; text-transform: uppercase; color: rgba(35, 33, 31, .55); }
+
+    /* ---------- Hero ---------- */
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(34px); } to { opacity: 1; transform: none; } }
+    .hero-stagger > * { opacity: 0; animation: fadeUp 1.2s cubic-bezier(.22, 1, .36, 1) forwards; }
+    .hero-stagger > *:nth-child(1) { animation-delay: .15s; }
+    .hero-stagger > *:nth-child(2) { animation-delay: .35s; }
+    .hero-stagger > *:nth-child(3) { animation-delay: .55s; }
+    .hero-stagger > *:nth-child(4) { animation-delay: .75s; }
+    .hero-stagger > *:nth-child(5) { animation-delay: .95s; }
+
+    @keyframes slowZoom { from { transform: scale(1.14); } to { transform: scale(1.04); } }
+    .hero-img { animation: slowZoom 16s cubic-bezier(.22, 1, .36, 1) forwards; }
+
+    @keyframes auraPulse { 0%, 100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.1); } }
+    .aura-glow { animation: auraPulse 9s ease-in-out infinite; }
+
+    @keyframes scrollLine { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform: scaleY(1); transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+    .scroll-line { animation: scrollLine 2.4s cubic-bezier(.65, 0, .35, 1) infinite; }
+
+    /* ---------- Reveal on scroll ---------- */
+    .js .reveal { opacity: 0; transform: translateY(30px); transition: opacity 1s cubic-bezier(.22, 1, .36, 1), transform 1s cubic-bezier(.22, 1, .36, 1); }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+
+    /* ---------- Service cards ---------- */
+    .service-card { position: relative; }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #E3CFA4, #C9A96E, #A98A52);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .7s cubic-bezier(.65, 0, .35, 1);
+      z-index: 10;
+    }
+    .service-card:hover::before { transform: scaleX(1); }
+
+    /* ---------- Before / After ---------- */
+    .ba { --pos: 50%; }
+    .ba-before { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+    .ba-before-img { filter: saturate(.66) brightness(.88) contrast(1.06) sepia(.16); }
+    .ba-after-img { filter: saturate(1.1) brightness(1.06) contrast(.98); }
+    .ba-noise {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.32  0 0 0 0 0.22  0 0 0 0 0.18  0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      mix-blend-mode: multiply;
+      opacity: .42;
+    }
+    .ba-shade { background: radial-gradient(ellipse at 50% 45%, rgba(60, 40, 30, 0) 35%, rgba(60, 40, 30, .28) 100%); }
+    .ba-handle { left: var(--pos); }
+    .ba-range { -webkit-appearance: none; appearance: none; background: transparent; touch-action: pan-y; }
+    .ba-range::-webkit-slider-runnable-track { background: transparent; height: 100%; }
+    .ba-range::-webkit-slider-thumb { -webkit-appearance: none; width: 56px; height: 600px; background: transparent; cursor: ew-resize; }
+    .ba-range::-moz-range-track { background: transparent; height: 100%; }
+    .ba-range::-moz-range-thumb { width: 56px; height: 600px; background: transparent; border: 0; cursor: ew-resize; }
+    .ba-range:focus-visible ~ .ba-handle .ba-knob { box-shadow: 0 0 0 5px rgba(201, 169, 110, .5), 0 10px 30px -8px rgba(0, 0, 0, .5); }
+
+    .case-tab { transition: all .35s ease; }
+    .case-tab.is-active { background: #23211F; color: #FAF6EF; border-color: #23211F; }
+    .case-fade { transition: opacity .35s ease; }
+
+    /* ---------- Carousel ---------- */
+    .carousel-track { transition: transform .8s cubic-bezier(.65, 0, .35, 1); }
+    .carousel-btn:disabled { opacity: .3; cursor: not-allowed; }
+    .dot { transition: all .4s ease; }
+    .dot.is-active { width: 2rem; background: #C9A96E; }
+
+    /* ---------- Form ---------- */
+    .field {
+      width: 100%;
+      background: #fff;
+      border: 1px solid rgba(201, 169, 110, .32);
+      padding: .95rem 1rem;
+      font-size: .92rem;
+      color: #23211F;
+      outline: none;
+      transition: border-color .3s ease, box-shadow .3s ease;
+      border-radius: 0;
+    }
+    .field::placeholder { color: rgba(35, 33, 31, .35); }
+    .field:focus { border-color: #C9A96E; box-shadow: 0 0 0 3px rgba(201, 169, 110, .18); }
+    .field.input-error { border-color: #B4553F; box-shadow: 0 0 0 3px rgba(180, 85, 63, .12); }
+    .field-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23A98A52' stroke-width='1.5'%3E%3Cpath d='M4 6l4 4 4-4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      padding-right: 2.75rem;
+    }
+    input[type="date"] { color-scheme: light; }
+    .flash-ring { animation: flashRing 1.8s ease; }
+    @keyframes flashRing { 0% { box-shadow: 0 0 0 0 rgba(201, 169, 110, .75); } 100% { box-shadow: 0 0 0 14px rgba(201, 169, 110, 0); } }
+
+    /* ---------- Mobile menu ---------- */
+    #mobileMenu { opacity: 0; pointer-events: none; transition: opacity .45s ease; }
+    #mobileMenu.open { opacity: 1; pointer-events: auto; }
+    .burger span { display: block; width: 24px; height: 1.5px; background: var(--nav-fg); transition: transform .45s cubic-bezier(.65, 0, .35, 1), opacity .3s ease; }
+    .burger span + span { margin-top: 6px; }
+    .burger.is-active span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+    .burger.is-active span:nth-child(2) { opacity: 0; }
+    .burger.is-active span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+    .mobile-link { transition: color .3s ease, padding-left .4s cubic-bezier(.65, 0, .35, 1); }
+    .mobile-link:hover { color: #C9A96E; padding-left: .75rem; }
+
+    /* ---------- Sticky mobile bar ---------- */
+    #mobileBar { transform: translateY(120%); transition: transform .5s cubic-bezier(.65, 0, .35, 1); }
+    #mobileBar.show { transform: translateY(0); }
+
+    /* ---------- Misc ---------- */
+    .gold-rule { height: 1px; background: linear-gradient(90deg, transparent, rgba(201, 169, 110, .7), transparent); }
+    .link-underline { position: relative; }
+    .link-underline::after { content: ''; position: absolute; left: 0; bottom: -3px; width: 100%; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform .5s cubic-bezier(.65, 0, .35, 1); }
+    .link-underline:hover::after { transform: scaleX(1); transform-origin: left; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased">
+
+  <!-- Reusable icons -->
+  <svg width="0" height="0" class="hidden" aria-hidden="true">
+    <symbol id="icon-star" viewBox="0 0 20 20"><path fill="currentColor" d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M14 6l6 6-6 6"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M6.5 4h3l1.5 4-2 1.5a11 11 0 005.5 5.5L16 13l4 1.5v3a2 2 0 01-2.2 2A16 16 0 014.5 6.2 2 2 0 016.5 4z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" fill="none" stroke="currentColor" stroke-width="1.3"/><path fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M4 7l8 6 8-6"/></symbol>
+  </svg>
+
+  <!-- ================= HEADER ================= -->
+  <header id="siteHeader" class="fixed inset-x-0 top-0 z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-20 lg:h-24 flex items-center justify-between">
+      <a href="#hero" class="flex items-center gap-3.5 group" aria-label="Aura Aesthetics — Home">
+        <svg class="w-10 h-10 text-gold transition-transform duration-700 group-hover:rotate-12" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" />
+          <path d="M11.5 31c3.4-6.8 7.7-10.2 12.5-10.2S33.1 24.2 36.5 31" stroke-linecap="round" />
+          <circle cx="24" cy="14.6" r="2.3" fill="currentColor" stroke="none" />
+        </svg>
+        <span class="leading-none">
+          <span class="block font-serif text-2xl sm:text-[1.7rem] tracking-[0.34em] nav-fg">AURA</span>
+          <span class="block text-[9px] tracking-[0.42em] uppercase nav-fg mt-1.5 opacity-70">Aesthetics · Miami</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-10" aria-label="Primary">
+        <a href="#about" class="nav-link">Philosophy</a>
+        <a href="#services" class="nav-link">Treatments</a>
+        <a href="#results" class="nav-link">Results</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-7">
+        <a href="tel:+13055550192" class="nav-link">(305) 555-0192</a>
+        <a href="#booking" class="btn btn-gold !py-3.5 !px-6">Book Consultation</a>
+      </div>
+
+      <button id="menuBtn" class="burger lg:hidden p-2 -mr-2" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= MOBILE MENU ================= -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 bg-charcoal text-cream lg:hidden" aria-hidden="true">
+    <div class="h-full flex flex-col justify-between px-6 sm:px-10 pt-28 pb-10 overflow-y-auto">
+      <nav class="flex flex-col gap-5 font-serif text-4xl sm:text-5xl font-light" aria-label="Mobile">
+        <a href="#about" class="mobile-link">Philosophy</a>
+        <a href="#services" class="mobile-link">Treatments</a>
+        <a href="#results" class="mobile-link">Results</a>
+        <a href="#reviews" class="mobile-link">Reviews</a>
+        <a href="#booking" class="mobile-link">Appointments</a>
+      </nav>
+      <div class="mt-10">
+        <a href="tel:+13055550192" class="block text-sm tracking-[0.24em] uppercase text-cream/70">(305) 555-0192</a>
+        <a href="#booking" class="btn btn-gold w-full mt-5 mobile-link">Book Consultation</a>
+        <p class="mt-6 text-xs tracking-[0.2em] uppercase text-cream/50">1450 Brickell Avenue · Suite 210 · Miami</p>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section id="hero" class="relative min-h-screen flex flex-col bg-charcoal overflow-hidden" aria-label="Introduction">
+      <div class="absolute inset-0 overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=2200&q=85"
+          alt="A woman with luminous, healthy skin"
+          class="hero-img w-full h-full object-cover object-[62%_center]"
+          fetchpriority="high"
+          onerror="this.style.opacity='0'"
+        />
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-r from-charcoal/90 via-charcoal/60 to-charcoal/20"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-transparent to-charcoal/40"></div>
+      <div class="aura-glow pointer-events-none absolute -top-40 -left-40 w-[42rem] h-[42rem] rounded-full bg-gold/20 blur-[130px]"></div>
+
+      <div class="relative z-10 flex-1 flex items-center max-w-7xl w-full mx-auto px-5 sm:px-8 lg:px-12 pt-28 pb-12">
+        <div class="max-w-3xl hero-stagger">
+          <p class="inline-flex items-center gap-4 text-[11px] tracking-[0.38em] uppercase text-gold-light">
+            <span class="h-px w-10 bg-gold"></span> Miami · Brickell
+          </p>
+          <h1 class="mt-7 font-serif font-light text-cream text-5xl sm:text-6xl lg:text-7xl xl:text-[5.4rem] leading-[1.03] tracking-[-0.01em]">
+            Where precision meets <em class="italic font-light text-gold-light">timeless</em> beauty.
+          </h1>
+          <p class="mt-7 max-w-xl text-cream/80 text-base sm:text-lg font-light leading-relaxed">
+            A luxury medical spa in the heart of Miami. Bespoke Botox, dermal fillers, and skin rejuvenation—performed by board-certified experts for results that whisper, never shout.
+          </p>
+          <div class="mt-10 flex flex-col sm:flex-row sm:items-center gap-4">
+            <a href="#booking" class="btn btn-gold">
+              Book Consultation
+              <svg class="w-4 h-4"><use href="#icon-arrow"/></svg>
+            </a>
+            <a href="#services" class="btn btn-outline-light">Explore Treatments</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero info bar -->
+      <div class="relative z-10 border-t border-cream/15 bg-charcoal/30 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-5 grid grid-cols-2 lg:grid-cols-4 gap-y-4 gap-x-6 text-[11px] tracking-[0.24em] uppercase text-cream/75">
+          <p class="flex items-center gap-3"><svg class="w-4 h-4 text-gold shrink-0"><use href="#icon-pin"/></svg><span>1450 Brickell Ave, Miami</span></p>
+          <p class="flex items-center gap-3"><svg class="w-4 h-4 text-gold shrink-0"><use href="#icon-clock"/></svg><span>Tue – Sat · 9am – 7pm</span></p>
+          <p class="flex items-center gap-3"><svg class="w-4 h-4 text-gold shrink-0"><use href="#icon-phone"/></svg><a href="tel:+13055550192" class="hover:text-cream transition">(305) 555-0192</a></p>
+          <p class="flex items-center gap-3"><span class="text-gold">★★★★★</span><span>4.9 · 480+ Reviews</span></p>
+        </div>
+      </div>
+
+      <div class="hidden lg:flex flex-col items-center gap-3 absolute right-8 xl:right-12 bottom-32 z-10 text-[10px] tracking-[0.34em] uppercase text-cream/60">
+        <span class="[writing-mode:vertical-rl]">Scroll</span>
+        <span class="w-px h-16 bg-cream/25 overflow-hidden"><span class="scroll-line block w-full h-full bg-gold"></span></span>
+      </div>
+    </section>
+
+    <!-- ================= PRESS BAR ================= -->
+    <section class="border-b border-gold/20 bg-cream" aria-label="Featured in">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-8 lg:py-10 flex flex-col md:flex-row items-center gap-6 md:gap-12">
+        <span class="text-[10px] uppercase tracking-[0.36em] text-charcoal/45 shrink-0">As featured in</span>
+        <div class="flex flex-wrap justify-center md:justify-between items-center gap-x-10 gap-y-4 w-full font-serif text-xl sm:text-2xl text-charcoal/40">
+          <span class="tracking-[0.34em]">VOGUE</span>
+          <span class="italic font-light tracking-[0.06em] text-2xl sm:text-3xl">Elle</span>
+          <span class="tracking-[0.4em] text-lg sm:text-xl">ALLURE</span>
+          <span class="italic font-light">Harper’s Bazaar</span>
+          <span class="tracking-[0.28em] text-lg sm:text-xl">MODERN LUXURY</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PHILOSOPHY ================= -->
+    <section id="about" class="py-24 lg:py-36">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 grid lg:grid-cols-12 gap-14 lg:gap-16 items-center">
+        <div class="lg:col-span-5 relative isolate reveal">
+          <div class="relative aspect-[4/5] overflow-hidden bg-cream-300">
+            <img
+              src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80"
+              alt="Serene treatment suite at Aura Aesthetics"
+              loading="lazy"
+              class="w-full h-full object-cover"
+              onerror="this.style.opacity='0'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/30 via-transparent to-transparent"></div>
+          </div>
+          <div class="hidden sm:block absolute -bottom-7 -right-7 w-3/4 h-3/4 border border-gold/50 -z-10"></div>
+          <div class="absolute left-4 sm:-left-8 bottom-8 bg-charcoal text-cream px-6 py-5 shadow-2xl">
+            <p class="font-serif text-4xl text-gold-light leading-none">12</p>
+            <p class="mt-2 text-[10px] uppercase tracking-[0.3em] text-cream/70">Years in Miami</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 lg:pl-8 reveal">
+          <p class="eyebrow">The Aura Approach</p>
+          <h2 class="mt-5 font-serif font-light text-4xl sm:text-5xl lg:text-6xl leading-[1.08]">
+            Subtle. Precise. <em class="italic font-light text-gold-dark">Undetectable.</em>
+          </h2>
+          <p class="mt-7 text-charcoal-soft text-base leading-relaxed max-w-2xl">
+            We founded Aura on a simple belief: the finest aesthetic work is invisible. Our physicians pair medical rigor with an artist’s eye—mapping your features, honoring your proportions, and enhancing what is already there.
+          </p>
+          <p class="mt-4 text-charcoal-soft text-base leading-relaxed max-w-2xl">
+            Every visit begins with a conversation, never a sales pitch. You will leave with a plan, transparent pricing, and results that look like you on your very best day.
+          </p>
+
+          <div class="mt-10 grid sm:grid-cols-3 gap-7 border-t border-gold/25 pt-8">
+            <div>
+              <p class="font-serif text-gold-dark text-2xl">01</p>
+              <h3 class="mt-2 font-serif text-2xl">Bespoke by design</h3>
+              <p class="mt-2 text-sm text-charcoal-soft leading-relaxed">Every face is mapped and treated as one of one.</p>
+            </div>
+            <div>
+              <p class="font-serif text-gold-dark text-2xl">02</p>
+              <h3 class="mt-2 font-serif text-2xl">Physician-led</h3>
+              <p class="mt-2 text-sm text-charcoal-soft leading-relaxed">Board-certified medical directors oversee every protocol.</p>
+            </div>
+            <div>
+              <p class="font-serif text-gold-dark text-2xl">03</p>
+              <h3 class="mt-2 font-serif text-2xl">Naturally you</h3>
+              <p class="mt-2 text-sm text-charcoal-soft leading-relaxed">We enhance, never mask. Never overfill, never freeze.</p>
+            </div>
+          </div>
+
+          <div class="mt-10 flex flex-wrap items-center gap-x-12 gap-y-6 border-t border-gold/25 pt-8">
+            <div>
+              <p class="font-serif text-4xl sm:text-5xl font-light">9,400<span class="text-gold">+</span></p>
+              <p class="mt-1 label">Treatments performed</p>
+            </div>
+            <div>
+              <p class="font-serif text-4xl sm:text-5xl font-light">4.9<span class="text-gold">★</span></p>
+              <p class="mt-1 label">Average patient rating</p>
+            </div>
+            <div>
+              <p class="font-serif text-4xl sm:text-5xl font-light">3</p>
+              <p class="mt-1 label">Medical providers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="py-24 lg:py-36 bg-cream-200/70 border-y border-gold/20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="max-w-2xl reveal">
+          <p class="eyebrow">Signature Treatments</p>
+          <h2 class="mt-5 font-serif font-light text-4xl sm:text-5xl lg:text-6xl leading-[1.08]">
+            Curated for <em class="italic font-light text-gold-dark">your</em> features.
+          </h2>
+          <p class="mt-6 text-charcoal-soft leading-relaxed">
+            Three signature treatments, performed with restraint and precision. Each plan is customized during your consultation—never templated.
+          </p>
+        </div>
+
+        <div class="mt-14 grid md:grid-cols-3 gap-7 lg:gap-9">
+          <!-- 01 -->
+          <article class="service-card group bg-cream-50 border border-gold/25 hover:border-gold/70 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_40px_70px_-40px_rgba(35,33,31,0.5)] flex flex-col reveal">
+            <div class="relative aspect-[4/5] overflow-hidden bg-cream-300">
+              <img
+                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=80"
+                alt="Close-up portrait representing Botox and Dysport treatment"
+                loading="lazy"
+                class="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105"
+                onerror="this.style.opacity='0'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal/65 via-charcoal/10 to-transparent"></div>
+              <span class="absolute top-5 left-5 font-serif text-3xl text-cream">01</span>
+              <span class="absolute bottom-5 left-5 text-[10px] uppercase tracking-[0.3em] text-cream/90">Neuromodulators</span>
+            </div>
+            <div class="p-7 lg:p-8 flex-1 flex flex-col">
+              <h3 class="font-serif text-3xl lg:text-[2.1rem] leading-tight">Botox &amp; Dysport</h3>
+              <p class="mt-3 text-sm text-charcoal-soft leading-relaxed">
+                Micro-dosed neuromodulators that relax targeted muscles for a rested, lifted look—never frozen, never overdone.
+              </p>
+              <dl class="mt-6 pt-5 border-t border-gold/20 grid grid-cols-2 gap-4">
+                <div>
+                  <dt class="label">Duration</dt>
+                  <dd class="mt-1.5 text-sm">15 – 30 min</dd>
+                </div>
+                <div>
+                  <dt class="label">Downtime</dt>
+                  <dd class="mt-1.5 text-sm">None</dd>
+                </div>
+              </dl>
+              <div class="mt-6 pt-5 border-t border-gold/20 flex items-center justify-between gap-4">
+                <p class="font-serif text-xl">From <span class="text-gold-dark">$13</span> <span class="text-sm text-charcoal/60 font-sans">/ unit</span></p>
+                <button type="button" data-service="botox" class="open-service inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.24em] text-charcoal hover:text-gold-dark transition">
+                  Explore
+                  <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"><use href="#icon-arrow"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="service-card group bg-cream-50 border border-gold/25 hover:border-gold/70 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_40px_70px_-40px_rgba(35,33,31,0.5)] flex flex-col reveal" style="transition-delay: 120ms;">
+            <div class="relative aspect-[4/5] overflow-hidden bg-cream-300">
+              <img
+                src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80"
+                alt="Portrait representing dermal filler artistry"
+                loading="lazy"
+                class="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105"
+                onerror="this.style.opacity='0'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal/65 via-charcoal/10 to-transparent"></div>
+              <span class="absolute top-5 left-5 font-serif text-3xl text-cream">02</span>
+              <span class="absolute bottom-5 left-5 text-[10px] uppercase tracking-[0.3em] text-cream/90">Volume &amp; Contour</span>
+            </div>
+            <div class="p-7 lg:p-8 flex-1 flex flex-col">
+              <h3 class="font-serif text-3xl lg:text-[2.1rem] leading-tight">Dermal Fillers</h3>
+              <p class="mt-3 text-sm text-charcoal-soft leading-relaxed">
+                Hyaluronic acid artistry for lips, cheeks, jawline, and under-eyes—balanced to your bone structure and natural harmony.
+              </p>
+              <dl class="mt-6 pt-5 border-t border-gold/20 grid grid-cols-2 gap-4">
+                <div>
+                  <dt class="label">Duration</dt>
+                  <dd class="mt-1.5 text-sm">30 – 45 min</dd>
+                </div>
+                <div>
+                  <dt class="label">Downtime</dt>
+                  <dd class="mt-1.5 text-sm">Minimal</dd>
+                </div>
+              </dl>
+              <div class="mt-6 pt-5 border-t border-gold/20 flex items-center justify-between gap-4">
+                <p class="font-serif text-xl">From <span class="text-gold-dark">$650</span> <span class="text-sm text-charcoal/60 font-sans">/ syringe</span></p>
+                <button type="button" data-service="fillers" class="open-service inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.24em] text-charcoal hover:text-gold-dark transition">
+                  Explore
+                  <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"><use href="#icon-arrow"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="service-card group bg-cream-50 border border-gold/25 hover:border-gold/70 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_40px_70px_-40px_rgba(35,33,31,0.5)] flex flex-col reveal" style="transition-delay: 240ms;">
+            <div class="relative aspect-[4/5] overflow-hidden bg-cream-300">
+              <img
+                src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+                alt="Microneedling treatment being performed"
+                loading="lazy"
+                class="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105"
+                onerror="this.style.opacity='0'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal/65 via-charcoal/10 to-transparent"></div>
+              <span class="absolute top-5 left-5 font-serif text-3xl text-cream">03</span>
+              <span class="absolute bottom-5 left-5 text-[10px] uppercase tracking-[0.3em] text-cream/90">Collagen Induction</span>
+            </div>
+            <div class="p-7 lg:p-8 flex-1 flex flex-col">
+              <h3 class="font-serif text-3xl lg:text-[2.1rem] leading-tight">Microneedling</h3>
+              <p class="mt-3 text-sm text-charcoal-soft leading-relaxed">
+                Medical-grade collagen induction with growth factors to refine texture, soften scars, and restore lit-from-within radiance.
+              </p>
+              <dl class="mt-6 pt-5 border-t border-gold/20 grid grid-cols-2 gap-4">
+                <div>
+                  <dt class="label">Duration</dt>
+                  <dd class="mt-1.5 text-sm">45 – 60 min</dd>
+                </div>
+                <div>
+                  <dt class="label">Downtime</dt>
+                  <dd class="mt-1.5 text-sm">24 hrs redness</dd>
+                </div>
+              </dl>
+              <div class="mt-6 pt-5 border-t border-gold/20 flex items-center justify-between gap-4">
+                <p class="font-serif text-xl">From <span class="text-gold-dark">$350</span> <span class="text-sm text-charcoal/60 font-sans">/ session</span></p>
+                <button type="button" data-service="microneedling" class="open-service inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.24em] text-charcoal hover:text-gold-dark transition">
+                  Explore
+                  <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"><use href="#icon-arrow"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-12 flex flex-col sm:flex-row items-center justify-between gap-5 pt-8 border-t border-gold/25 reveal">
+          <p class="text-sm text-charcoal-soft">Unsure where to begin? Your consultation includes a complimentary facial analysis and personalized plan.</p>
+          <a href="#booking" class="btn btn-dark shrink-0">Schedule a Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESULTS (BEFORE / AFTER) ================= -->
+    <section id="results" class="py-24 lg:py-36">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+          <div class="max-w-2xl reveal">
+            <p class="eyebrow">Real Results</p>
+            <h2 class="mt-5 font-serif font-light text-4xl sm:text-5xl lg:text-6xl leading-[1.08]">
+              The difference is in the <em class="italic font-light text-gold-dark">details</em>.
+            </h2>
+          </div>
+          <div class="flex flex-wrap gap-2.5 reveal" role="tablist" aria-label="Treatment results">
+            <button type="button" role="tab" aria-selected="true" data-case="0" class="case-tab is-active px-5 py-3 border border-gold/40 text-[11px] uppercase tracking-[0.22em] text-charcoal/75 hover:border-charcoal">Botox &amp; Dysport</button>
+            <button type="button" role="tab" aria-selected="false" data-case="1" class="case-tab px-5 py-3 border border-gold/40 text-[11px] uppercase tracking-[0.22em] text-charcoal/75 hover:border-charcoal">Dermal Fillers</button>
+            <button type="button" role="tab" aria-selected="false" data-case="2" class="case-tab px-5 py-3 border border-gold/40 text-[11px] uppercase tracking-[0.22em] text-charcoal/75 hover:border-charcoal">Microneedling</button>
+          </div>
+        </div>
+
+        <div class="mt-12 lg:mt-16 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div class="lg:col-span-7 reveal">
+            <div id="baSlider" class="ba relative aspect-[4/5] sm:aspect-[16/11] lg:aspect-[5/4] overflow-hidden bg-cream-300 select-none">
+              <!-- After (base) -->
+              <img id="baAfter" src="" alt="" class="ba-after-img absolute inset-0 w-full h-full object-cover" draggable="false" />
+              <!-- Before (clipped) -->
+              <div class="ba-before absolute inset-0">
+                <img id="baBefore" src="" alt="" class="ba-before-img w-full h-full object-cover" draggable="false" />
+                <div class="ba-noise absolute inset-0"></div>
+                <div class="ba-shade absolute inset-0"></div>
+              </div>
+
+              <span class="absolute top-4 left-4 sm:top-5 sm:left-5 z-10 px-3.5 py-1.5 bg-charcoal/70 backdrop-blur-sm text-cream text-[10px] uppercase tracking-[0.3em]">Before</span>
+              <span class="absolute top-4 right-4 sm:top-5 sm:right-5 z-10 px-3.5 py-1.5 bg-cream/85 backdrop-blur-sm text-charcoal text-[10px] uppercase tracking-[0.3em]">After</span>
+
+              <input id="baRange" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after results" class="ba-range absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20 m-0" />
+
+              <div class="ba-handle absolute inset-y-0 z-10 pointer-events-none -translate-x-1/2">
+                <span class="absolute inset-y-0 left-1/2 -translate-x-1/2 w-px bg-cream/90 shadow-[0_0_12px_rgba(0,0,0,0.35)]"></span>
+                <span class="ba-knob absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-cream text-charcoal flex items-center justify-center shadow-[0_10px_30px_-8px_rgba(0,0,0,0.5)] transition-shadow">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M8 8l-4 4 4 4M16 8l4 4-4 4" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-3 text-xs text-charcoal/55">
+              <p class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-gold-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg>
+                Drag the handle to compare
+              </p>
+              <p>Illustrative imagery · Individual results vary</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 reveal">
+            <div id="caseInfo" class="case-fade">
+              <p id="caseNumber" class="font-serif text-gold text-5xl sm:text-6xl font-light leading-none">01</p>
+              <h3 id="caseTitle" class="mt-3 font-serif text-3xl sm:text-4xl lg:text-[2.6rem] leading-tight">Upper-face softening</h3>
+              <p id="caseTimeline" class="mt-3 text-[11px] uppercase tracking-[0.28em] text-charcoal/60">14 days after treatment</p>
+
+              <dl id="caseDetails" class="mt-8 divide-y divide-gold/25 border-y border-gold/25"></dl>
+
+              <blockquote id="caseQuote" class="mt-8 font-serif italic text-2xl sm:text-[1.7rem] leading-snug text-charcoal/85"></blockquote>
+              <p id="casePatient" class="mt-3 label"></p>
+            </div>
+
+            <div class="mt-9 flex flex-wrap items-center gap-5">
+              <a href="#booking" id="caseBook" class="btn btn-dark">Book this treatment</a>
+              <a href="#services" class="text-[11px] uppercase tracking-[0.26em] text-charcoal/70 hover:text-charcoal link-underline">View all treatments</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section id="reviews" class="py-24 lg:py-36 bg-charcoal text-cream relative overflow-hidden">
+      <div class="pointer-events-none absolute -top-48 right-0 w-[36rem] h-[36rem] rounded-full bg-gold/10 blur-[140px]"></div>
+
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+          <div class="max-w-2xl reveal">
+            <p class="eyebrow eyebrow-light">Patient Stories</p>
+            <h2 class="mt-5 font-serif font-light text-4xl sm:text-5xl lg:text-6xl leading-[1.08]">
+              The highest compliment is that <em class="italic font-light text-gold-light">no one can tell</em>.
+            </h2>
+          </div>
+          <div class="reveal lg:text-right">
+            <div class="flex items-center lg:justify-end gap-1.5 text-gold" aria-label="Rated 4.9 out of 5">
+              <svg class="w-5 h-5"><use href="#icon-star"/></svg>
+              <svg class="w-5 h-5"><use href="#icon-star"/></svg>
+              <svg class="w-5 h-5"><use href="#icon-star"/></svg>
+              <svg class="w-5 h-5"><use href="#icon-star"/></svg>
+              <svg class="w-5 h-5"><use href="#icon-star"/></svg>
+            </div>
+            <p class="mt-3 font-serif text-3xl">4.9 <span class="text-cream/50 text-xl">/ 5.0</span></p>
+            <p class="mt-1 text-[11px] uppercase tracking-[0.26em] text-cream/55">480+ verified patient reviews</p>
+          </div>
+        </div>
+
+        <div class="mt-14 reveal">
+          <div id="reviewsViewport" class="overflow-hidden">
+            <div id="reviewsTrack" class="carousel-track flex gap-6">
+              <!-- Review 1 -->
+              <article class="shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] border border-cream/12 bg-charcoal-light/60 p-8 lg:p-9 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between">
+                    <div class="flex gap-1 text-gold">
+                      <svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg>
+                    </div>
+                    <span class="font-serif text-5xl leading-none text-gold/50">“</span>
+                  </div>
+                  <p class="mt-5 text-cream/85 leading-relaxed text-[15px]">
+                    I was terrified of looking overdone. Dr. Ruiz listened, mapped my face, and the result is the most natural I’ve ever had. Friends just ask if I’ve been on vacation.
+                  </p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-cream/10">
+                  <p class="font-serif text-2xl">Sofia M.</p>
+                  <p class="mt-1 text-[10px] uppercase tracking-[0.28em] text-gold-light">Botox &amp; Dysport · Verified patient</p>
+                </div>
+              </article>
+
+              <!-- Review 2 -->
+              <article class="shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] border border-cream/12 bg-charcoal-light/60 p-8 lg:p-9 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between">
+                    <div class="flex gap-1 text-gold">
+                      <svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg>
+                    </div>
+                    <span class="font-serif text-5xl leading-none text-gold/50">“</span>
+                  </div>
+                  <p class="mt-5 text-cream/85 leading-relaxed text-[15px]">
+                    The clinic feels like a five-star hotel—zero wait, zero pressure. My lips are balanced and soft, and for the first time in years I actually love photos of myself.
+                  </p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-cream/10">
+                  <p class="font-serif text-2xl">Camille R.</p>
+                  <p class="mt-1 text-[10px] uppercase tracking-[0.28em] text-gold-light">Dermal Fillers · Verified patient</p>
+                </div>
+              </article>
+
+              <!-- Review 3 -->
+              <article class="shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] border border-cream/12 bg-charcoal-light/60 p-8 lg:p-9 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between">
+                    <div class="flex gap-1 text-gold">
+                      <svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg>
+                    </div>
+                    <span class="font-serif text-5xl leading-none text-gold/50">“</span>
+                  </div>
+                  <p class="mt-5 text-cream/85 leading-relaxed text-[15px]">
+                    After three sessions my skin texture completely changed. The glow is real, my pores look refined, and makeup sits so much better. Worth every minute.
+                  </p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-cream/10">
+                  <p class="font-serif text-2xl">Daniela V.</p>
+                  <p class="mt-1 text-[10px] uppercase tracking-[0.28em] text-gold-light">Microneedling · Verified patient</p>
+                </div>
+              </article>
+
+              <!-- Review 4 -->
+              <article class="shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] border border-cream/12 bg-charcoal-light/60 p-8 lg:p-9 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between">
+                    <div class="flex gap-1 text-gold">
+                      <svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg>
+                    </div>
+                    <span class="font-serif text-5xl leading-none text-gold/50">“</span>
+                  </div>
+                  <p class="mt-5 text-cream/85 leading-relaxed text-[15px]">
+                    From consultation to follow-up, everything is thoughtful. They actually talked me out of a treatment I didn’t need. That’s how you know you’re in the right place.
+                  </p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-cream/10">
+                  <p class="font-serif text-2xl">Lauren K.</p>
+                  <p class="mt-1 text-[10px] uppercase tracking-[0.28em] text-gold-light">Botox &amp; Dysport · Verified patient</p>
+                </div>
+              </article>
+
+              <!-- Review 5 -->
+              <article class="shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] border border-cream/12 bg-charcoal-light/60 p-8 lg:p-9 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between">
+                    <div class="flex gap-1 text-gold">
+                      <svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg>
+                    </div>
+                    <span class="font-serif text-5xl leading-none text-gold/50">“</span>
+                  </div>
+                  <p class="mt-5 text-cream/85 leading-relaxed text-[15px]">
+                    I fly in from New York for my appointments here. Subtle, precise, and never rushed—that should tell you everything you need to know.
+                  </p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-cream/10">
+                  <p class="font-serif text-2xl">Priya S.</p>
+                  <p class="mt-1 text-[10px] uppercase tracking-[0.28em] text-gold-light">Dermal Fillers · Verified patient</p>
+                </div>
+              </article>
+
+              <!-- Review 6 -->
+              <article class="shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] border border-cream/12 bg-charcoal-light/60 p-8 lg:p-9 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between">
+                    <div class="flex gap-1 text-gold">
+                      <svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg><svg class="w-4 h-4"><use href="#icon-star"/></svg>
+                    </div>
+                    <span class="font-serif text-5xl leading-none text-gold/50">“</span>
+                  </div>
+                  <p class="mt-5 text-cream/85 leading-relaxed text-[15px]">
+                    The attention to detail is unmatched. My jawline looks sculpted, my skin looks rested, and not a single person has guessed I’ve had anything done.
+                  </p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-cream/10">
+                  <p class="font-serif text-2xl">Mariana A.</p>
+                  <p class="mt-1 text-[10px] uppercase tracking-[0.28em] text-gold-light">Microneedling · Verified patient</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="mt-10 flex items-center justify-between gap-6">
+            <div id="reviewDots" class="flex items-center gap-2" aria-label="Review pages"></div>
+            <div class="flex items-center gap-3">
+              <button type="button" id="reviewPrev" aria-label="Previous reviews" class="carousel-btn w-12 h-12 border border-cream/25 text-cream hover:border-gold hover:text-gold transition flex items-center justify-center">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+              </button>
+              <button type="button" id="reviewNext" aria-label="Next reviews" class="carousel-btn w-12 h-12 border border-cream/25 text-cream hover:border-gold hover:text-gold transition flex items-center justify-center">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOOKING ================= -->
+    <section id="booking" class="py-24 lg:py-36 bg-cream-200/60 border-t border-gold/20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <div class="lg:col-span-5 reveal">
+          <p class="eyebrow">Appointments</p>
+          <h2 class="mt-5 font-serif font-light text-4xl sm:text-5xl lg:text-6xl leading-[1.08]">
+            Reserve your <em class="italic font-light text-gold-dark">consultation</em>.
+          </h2>
+          <p class="mt-6 text-charcoal-soft leading-relaxed">
+            Your private consultation includes a facial analysis, a personalized treatment plan, and transparent pricing—with no obligation to treat.
+          </p>
+
+          <ul class="mt-10 space-y-6">
+            <li class="flex gap-4">
+              <span class="w-11 h-11 shrink-0 border border-gold/40 flex items-center justify-center text-gold-dark"><svg class="w-5 h-5"><use href="#icon-pin"/></svg></span>
+              <div>
+                <p class="label">Visit</p>
+                <p class="mt-1.5 text-sm leading-relaxed">1450 Brickell Avenue, Suite 210<br />Miami, FL 33131</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <span class="w-11 h-11 shrink-0 border border-gold/40 flex items-center justify-center text-gold-dark"><svg class="w-5 h-5"><use href="#icon-clock"/></svg></span>
+              <div>
+                <p class="label">Hours</p>
+                <p class="mt-1.5 text-sm leading-relaxed">Tuesday – Saturday · 9:00 am – 7:00 pm<br />Closed Sunday &amp; Monday</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <span class="w-11 h-11 shrink-0 border border-gold/40 flex items-center justify-center text-gold-dark"><svg class="w-5 h-5"><use href="#icon-phone"/></svg></span>
+              <div>
+                <p class="label">Concierge</p>
+                <p class="mt-1.5 text-sm leading-relaxed"><a href="tel:+13055550192" class="hover:text-gold-dark transition">(305) 555-0192</a><br /><a href="mailto:concierge@auraaesthetics.com" class="hover:text-gold-dark transition">concierge@auraaesthetics.com</a></p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="mt-10 p-7 bg-cream border border-gold/25">
+            <p class="font-serif text-2xl">What to expect</p>
+            <ol class="mt-4 space-y-3 text-sm text-charcoal-soft">
+              <li class="flex gap-3"><span class="font-serif text-gold-dark text-lg leading-none">01</span><span>A 30-minute private consultation with a medical provider.</span></li>
+              <li class="flex gap-3"><span class="font-serif text-gold-dark text-lg leading-none">02</span><span>Digital facial analysis and a bespoke treatment plan.</span></li>
+              <li class="flex gap-3"><span class="font-serif text-gold-dark text-lg leading-none">03</span><span>Same-day treatment available for most services.</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 reveal">
+          <div class="bg-cream-50 border border-gold/30 p-7 sm:p-10 lg:p-12 shadow-[0_50px_90px_-55px_rgba(35,33,31,0.55)]">
+            <div id="formWrap">
+              <div class="flex flex-wrap items-baseline justify-between gap-2 pb-6 border-b border-gold/20">
+                <h3 class="font-serif text-3xl">Request an appointment</h3>
+                <p class="text-[10px] uppercase tracking-[0.28em] text-charcoal/50">Complimentary consultation</p>
+              </div>
+
+              <form id="bookingForm" class="mt-7 space-y-6" novalidate>
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="name" class="block label mb-2">Full name *</label>
+                    <input id="name" name="name" type="text" autocomplete="name" placeholder="Sofia Martinez" class="field" />
+                    <p id="err-name" class="hidden mt-2 text-xs text-[#B4553F]"></p>
+                  </div>
+                  <div>
+                    <label for="email" class="block label mb-2">Email *</label>
+                    <input id="email" name="email" type="email" autocomplete="email" placeholder="sofia@email.com" class="field" />
+                    <p id="err-email" class="hidden mt-2 text-xs text-[#B4553F]"></p>
+                  </div>
+                  <div>
+                    <label for="phone" class="block label mb-2">Phone *</label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(305) 555-0192" class="field" />
+                    <p id="err-phone" class="hidden mt-2 text-xs text-[#B4553F]"></p>
+                  </div>
+                  <div>
+                    <label for="treatment" class="block label mb-2">Treatment *</label>
+                    <select id="treatment" name="treatment" class="field field-select">
+                      <option value="">Select a treatment</option>
+                      <option value="Botox & Dysport">Botox &amp; Dysport</option>
+                      <option value="Dermal Fillers">Dermal Fillers</option>
+                      <option value="Microneedling">Microneedling</option>
+                      <option value="Complimentary Consultation">Not sure — guide me</option>
+                    </select>
+                    <p id="err-treatment" class="hidden mt-2 text-xs text-[#B4553F]"></p>
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="date" class="block label mb-2">Preferred date *</label>
+                    <input id="date" name="date" type="date" class="field" />
+                    <p id="err-date" class="hidden mt-2 text-xs text-[#B4553F]"></p>
+                    <p class="mt-2 text-[11px] text-charcoal/50">Open Tuesday – Saturday</p>
+                  </div>
+                  <div>
+                    <span class="block label mb-2">Preferred time *</span>
+                    <div class="grid grid-cols-3 gap-2" role="radiogroup" aria-label="Preferred time">
+                      <label class="cursor-pointer">
+                        <input type="radio" name="time" value="Morning (9am – 12pm)" class="peer sr-only" checked />
+                        <span class="block text-center py-3.5 border border-gold/30 text-[11px] uppercase tracking-[0.16em] text-charcoal/75 transition peer-checked:bg-charcoal peer-checked:text-cream peer-checked:border-charcoal hover:border-gold">Morning</span>
+                      </label>
+                      <label class="cursor-pointer">
+                        <input type="radio" name="time" value="Afternoon (12pm – 4pm)" class="peer sr-only" />
+                        <span class="block text-center py-3.5 border border-gold/30 text-[11px] uppercase tracking-[0.16em] text-charcoal/75 transition peer-checked:bg-charcoal peer-checked:text-cream peer-checked:border-charcoal hover:border-gold">Afternoon</span>
+                      </label>
+                      <label class="cursor-pointer">
+                        <input type="radio" name="time" value="Evening (4pm – 7pm)" class="peer sr-only" />
+                        <span class="block text-center py-3.5 border border-gold/30 text-[11px] uppercase tracking-[0.16em] text-charcoal/75 transition peer-checked:bg-charcoal peer-checked:text-cream peer-checked:border-charcoal hover:border-gold">Evening</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="notes" class="block label mb-2">Notes <span class="normal-case tracking-normal text-charcoal/40">(optional)</span></label>
+                  <textarea id="notes" name="notes" rows="3" placeholder="Tell us about your goals, concerns, or any upcoming events…" class="field resize-none"></textarea>
+                </div>
+
+                <div>
+                  <label class="flex items-start gap-3 cursor-pointer">
+                    <input id="consent" type="checkbox" class="mt-1 w-4 h-4 accent-[#C9A96E] border-gold/50" />
+                    <span class="text-xs text-charcoal-soft leading-relaxed">I agree to be contacted by Aura Aesthetics regarding my appointment. Your information is kept strictly confidential.</span>
+                  </label>
+                  <p id="err-consent" class="hidden mt-2 text-xs text-[#B4553F]"></p>
+                </div>
+
+                <button type="submit" id="submitBtn" class="btn btn-gold w-full">
+                  <span>Request Consultation</span>
+                  <svg class="w-4 h-4"><use href="#icon-arrow"/></svg>
+                </button>
+
+                <p class="text-center text-[11px] text-charcoal/50">No payment required. Our concierge confirms appointments within two business hours.</p>
+              </form>
+            </div>
+
+            <!-- Success state -->
+            <div id="bookingSuccess" class="hidden text-center py-8" aria-live="polite">
+              <div class="mx-auto w-16 h-16 rounded-full border border-gold flex items-center justify-center text-gold-dark">
+                <svg class="w-7 h-7"><use href="#icon-check"/></svg>
+              </div>
+              <p class="mt-6 eyebrow justify-center">Request received</p>
+              <h3 class="mt-4 font-serif text-4xl sm:text-5xl">Thank you, <span id="confirmName" class="italic text-gold-dark">Sofia</span>.</h3>
+              <p class="mt-4 text-sm text-charcoal-soft max-w-md mx-auto leading-relaxed">
+                Our concierge has received your request and will contact you shortly to finalize your visit.
+              </p>
+              <dl class="mt-8 border-y border-gold/25 divide-y divide-gold/20 text-left max-w-md mx-auto text-sm">
+                <div class="flex justify-between gap-4 py-3.5"><dt class="label">Treatment</dt><dd id="confirmTreatment" class="text-right"></dd></div>
+                <div class="flex justify-between gap-4 py-3.5"><dt class="label">Preferred date</dt><dd id="confirmDate" class="text-right"></dd></div>
+                <div class="flex justify-between gap-4 py-3.5"><dt class="label">Preferred time</dt><dd id="confirmTime" class="text-right"></dd></div>
+                <div class="flex justify-between gap-4 py-3.5"><dt class="label">Confirmation to</dt><dd id="confirmEmail" class="text-right break-all"></dd></div>
+              </dl>
+              <button type="button" id="bookAnother" class="btn btn-dark mt-8">Book another appointment</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-charcoal-deep text-cream/75 pt-20 pb-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-12 gap-12 pb-14 border-b border-cream/10">
+        <div class="lg:col-span-4">
+          <a href="#hero" class="flex items-center gap-3.5" aria-label="Aura Aesthetics — Home">
+            <svg class="w-10 h-10 text-gold" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+              <circle cx="24" cy="24" r="21" />
+              <path d="M11.5 31c3.4-6.8 7.7-10.2 12.5-10.2S33.1 24.2 36.5 31" stroke-linecap="round" />
+              <circle cx="24" cy="14.6" r="2.3" fill="currentColor" stroke="none" />
+            </svg>
+            <span class="leading-none">
+              <span class="block font-serif text-2xl tracking-[0.34em] text-cream">AURA</span>
+              <span class="block text-[9px] tracking-[0.42em] uppercase text-cream/60 mt-1.5">Aesthetics · Miami</span>
+            </span>
+          </a>
+          <p class="mt-6 text-sm leading-relaxed max-w-xs text-cream/60">
+            A physician-led medical spa dedicated to subtle, natural-looking enhancement in the heart of Brickell.
+          </p>
+          <div class="mt-7 flex items-center gap-3">
+            <a href="#booking" aria-label="Instagram" class="w-10 h-10 border border-cream/20 flex items-center justify-center hover:border-gold hover:text-gold transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#booking" aria-label="TikTok" class="w-10 h-10 border border-cream/20 flex items-center justify-center hover:border-gold hover:text-gold transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.5a3.5 3.5 0 11-3.5-3.5"/><path d="M14 4c.6 2.5 2.3 4.2 5 4.5"/></svg>
+            </a>
+            <a href="#booking" aria-label="Facebook" class="w-10 h-10 border border-cream/20 flex items-center justify-center hover:border-gold hover:text-gold transition">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4h-2a3 3 0 00-3 3v12M8 11h7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3">
+          <p class="text-[10px] uppercase tracking-[0.34em] text-gold">Treatments</p>
+          <ul class="mt-5 space-y-3 text-sm">
+            <li><button type="button" data-service="botox" class="open-service hover:text-cream transition">Botox &amp; Dysport</button></li>
+            <li><button type="button" data-service="fillers" class="open-service hover:text-cream transition">Dermal Fillers</button></li>
+            <li><button type="button" data-service="microneedling" class="open-service hover:text-cream transition">Microneedling</button></li>
+            <li><a href="#booking" class="hover:text-cream transition">Complimentary Consultation</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <p class="text-[10px] uppercase tracking-[0.34em] text-gold">Explore</p>
+          <ul class="mt-5 space-y-3 text-sm">
+            <li><a href="#about" class="hover:text-cream transition">Our Philosophy</a></li>
+            <li><a href="#results" class="hover:text-cream transition">Before &amp; After</a></li>
+            <li><a href="#reviews" class="hover:text-cream transition">Patient Stories</a></li>
+            <li><a href="#booking" class="hover:text-cream transition">Book an Appointment</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2">
+          <p class="text-[10px] uppercase tracking-[0.34em] text-gold">Visit</p>
+          <p class="mt-5 text-sm leading-relaxed text-cream/70">1450 Brickell Avenue<br />Suite 210<br />Miami, FL 33131</p>
+          <p class="mt-4 text-sm"><a href="tel:+13055550192" class="hover:text-cream transition">(305) 555-0192</a></p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs text-cream/45">
+        <p>© <span id="year"></span> Aura Aesthetics Medical Spa. All rights reserved.</p>
+        <div class="flex flex-wrap gap-6">
+          <a href="#booking" class="hover:text-cream transition">Privacy</a>
+          <a href="#booking" class="hover:text-cream transition">Terms</a>
+          <a href="#booking" class="hover:text-cream transition">Patient Forms</a>
+        </div>
+      </div>
+      <p class="mt-6 text-[11px] leading-relaxed text-cream/35 max-w-4xl">
+        Results vary by individual. All medical treatments are performed by licensed, board-certified professionals following an in-person consultation. Before-and-after imagery is illustrative and has been edited to demonstrate treatment goals.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ================= STICKY MOBILE CTA ================= -->
+  <div id="mobileBar" class="md:hidden fixed bottom-0 inset-x-0 z-30 p-3 bg-cream/95 backdrop-blur-md border-t border-gold/30 shadow-[0_-10px_30px_-15px_rgba(35,33,31,0.4)]">
+    <a href="#booking" class="btn btn-gold w-full !py-3.5">Book Consultation</a>
+  </div>
+
+  <!-- ================= SERVICE MODAL ================= -->
+  <div id="serviceModal" class="fixed inset-0 z-[70] hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div id="modalBackdrop" class="absolute inset-0 bg-charcoal/75 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+    <div class="absolute inset-0 overflow-y-auto">
+      <div class="min-h-full flex items-center justify-center p-4 sm:p-6 lg:p-10">
+        <div id="modalPanel" class="relative w-full max-w-4xl bg-cream-50 border border-gold/30 shadow-2xl overflow-hidden opacity-0 translate-y-6 transition-all duration-500">
+          <button type="button" id="modalClose" aria-label="Close dialog" class="absolute top-4 right-4 z-10 w-10 h-10 bg-cream/90 text-charcoal hover:bg-charcoal hover:text-cream transition flex items-center justify-center">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+          <div class="grid md:grid-cols-12">
+            <div class="md:col-span-5 relative aspect-[16/10] md:aspect-auto bg-cream-300">
+              <img id="modalImg" src="" alt="" class="absolute inset-0 w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal/40 via-transparent to-transparent md:hidden"></div>
+            </div>
+            <div class="md:col-span-7 p-7 sm:p-10">
+              <p id="modalTag" class="eyebrow"></p>
+              <h3 id="modalTitle" class="mt-4 font-serif text-4xl sm:text-5xl leading-tight"></h3>
+              <p id="modalLead" class="mt-4 font-serif italic text-xl text-charcoal/80"></p>
+              <p id="modalBody" class="mt-4 text-sm leading-relaxed text-charcoal-soft"></p>
+              <ul id="modalBenefits" class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-3 text-sm"></ul>
+              <dl class="mt-8 grid grid-cols-2 gap-y-5 gap-x-6 border-t border-gold/25 pt-6 text-sm">
+                <div><dt class="label">Duration</dt><dd id="modalDuration" class="mt-1.5"></dd></div>
+                <div><dt class="label">Downtime</dt><dd id="modalDowntime" class="mt-1.5"></dd></div>
+                <div><dt class="label">Results</dt><dd id="modalResults" class="mt-1.5"></dd></div>
+                <div><dt class="label">Investment</dt><dd id="modalPrice" class="mt-1.5"></dd></div>
+              </dl>
+              <div class="mt-8 flex flex-wrap items-center gap-5">
+                <button type="button" id="modalBook" class="btn btn-gold">Book this treatment</button>
+                <button type="button" id="modalClose2" class="text-[11px] uppercase tracking-[0.26em] text-charcoal/60 hover:text-charcoal link-underline">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      const $ = (sel, ctx) => (ctx || document).querySelector(sel);
+      const $$ = (sel, ctx) => Array.from((ctx || document).querySelectorAll(sel));
+
+      /* ---------- Header, mobile menu & sticky bar ---------- */
+      const header = $('#siteHeader');
+      const menuBtn = $('#menuBtn');
+      const mobileMenu = $('#mobileMenu');
+      const mobileBar = $('#mobileBar');
+      const bookingSection = $('#booking');
+      let menuOpen = false;
+
+      function setMenu(open) {
+        menuOpen = open;
+        mobileMenu.classList.toggle('open', open);
+        mobileMenu.setAttribute('aria-hidden', String(!open));
+        menuBtn.classList.toggle('is-active', open);
+        menuBtn.setAttribute('aria-expanded', String(open));
+        menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        header.classList.toggle('menu-open', open);
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+
+      menuBtn.addEventListener('click', () => setMenu(!menuOpen));
+      $$('.mobile-link').forEach(link => link.addEventListener('click', () => setMenu(false)));
+
+      let ticking = false;
+      function onScroll() {
+        const y = window.scrollY;
+        header.classList.toggle('scrolled', y > 40);
+
+        const rect = bookingSection.getBoundingClientRect();
+        const inBooking = rect.top < window.innerHeight * 0.75 && rect.bottom > 0;
+        mobileBar.classList.toggle('show', y > window.innerHeight * 0.7 && !inBooking);
+        ticking = false;
+      }
+      window.addEventListener('scroll', () => {
+        if (!ticking) { window.requestAnimationFrame(onScroll); ticking = true; }
+      }, { passive: true });
+      onScroll();
+
+      /* ---------- Reveal on scroll ---------- */
+      const revealEls = $$('.reveal');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealEls.forEach(el => io.observe(el));
+      } else {
+        revealEls.forEach(el => el.classList.add('is-visible'));
+      }
+
+      /* ---------- Service detail modal ---------- */
+      const SERVICES = {
+        botox: {
+          tag: 'Neuromodulators',
+          title: 'Botox & Dysport',
+          lead: 'Soften expression lines while keeping the expressions that make you, you.',
+          body: 'Using micro-dosed, precision placement, our injectors relax only the muscles responsible for unwanted lines. The result is a rested, lifted appearance—never frozen, never overdone.',
+          image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=80',
+          benefits: ['Forehead, frown lines & crow’s feet', 'Jawline slimming & TMJ relief', 'Lip flip & gummy smile softening', 'Excessive sweating (hyperhidrosis)'],
+          duration: '15 – 30 minutes',
+          downtime: 'None — return to your day',
+          results: 'Visible in 3–5 days · lasts 3–4 months',
+          price: 'From $13 / unit',
+          select: 'Botox & Dysport'
+        },
+        fillers: {
+          tag: 'Volume & Contour',
+          title: 'Dermal Fillers',
+          lead: 'Restore lost volume and sculpt refined contours with hyaluronic acid artistry.',
+          body: 'From softly hydrated lips to lifted cheeks and a defined jawline, every syringe is placed with an artist’s eye for proportion—harmonized to your bone structure and facial balance.',
+          image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80',
+          benefits: ['Lip enhancement & hydration', 'Cheek lift & mid-face volume', 'Jawline & chin definition', 'Under-eye hollows & smile lines'],
+          duration: '30 – 45 minutes',
+          downtime: 'Minimal · 24–48 hours',
+          results: 'Immediate · lasts 9–18 months',
+          price: 'From $650 / syringe',
+          select: 'Dermal Fillers'
+        },
+        microneedling: {
+          tag: 'Collagen Induction',
+          title: 'Microneedling',
+          lead: 'Awaken your skin’s own collagen for smoother texture and lit-from-within radiance.',
+          body: 'Medical-grade microneedling paired with growth factors and peptides creates micro-channels that trigger the skin’s natural repair response—refining pores, scars, and fine lines over time.',
+          image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80',
+          benefits: ['Refines pores & uneven texture', 'Softens acne scars & fine lines', 'Brightens tone & pigmentation', 'Optional PRP or exosome boost'],
+          duration: '45 – 60 minutes',
+          downtime: '24 hours of redness',
+          results: 'Progressive · series of 3',
+          price: 'From $350 / session',
+          select: 'Microneedling'
+        }
+      };
+
+      const modal = $('#serviceModal');
+      const modalBackdrop = $('#modalBackdrop');
+      const modalPanel = $('#modalPanel');
+      const modalClose = $('#modalClose');
+      let lastFocused = null;
+      let activeService = null;
+
+      function openService(key) {
+        const s = SERVICES[key];
+        if (!s) return;
+        activeService = s;
+        $('#modalImg').src = s.image;
+        $('#modalImg').alt = s.title;
+        $('#modalTag').textContent = s.tag;
+        $('#modalTitle').textContent = s.title;
+        $('#modalLead').textContent = s.lead;
+        $('#modalBody').textContent = s.body;
+        $('#modalDuration').textContent = s.duration;
+        $('#modalDowntime').textContent = s.downtime;
+        $('#modalResults').textContent = s.results;
+        $('#modalPrice').textContent = s.price;
+        $('#modalBenefits').innerHTML = s.benefits.map(b => (
+          '<li class="flex items-start gap-2.5"><svg class="w-4 h-4 text-gold-dark shrink-0 mt-0.5"><use href="#icon-check"/></svg><span>' + b + '</span></li>'
+        )).join('');
+
+        modal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+        lastFocused = document.activeElement;
+        requestAnimationFrame(() => {
+          modalBackdrop.classList.remove('opacity-0');
+          modalPanel.classList.remove('opacity-0', 'translate-y-6');
+          modalClose.focus();
+        });
+      }
+
+      function closeService() {
+        modalBackdrop.classList.add('opacity-0');
+        modalPanel.classList.add('opacity-0', 'translate-y-6');
+        document.body.style.overflow = menuOpen ? 'hidden' : '';
+        setTimeout(() => {
+          modal.classList.add('hidden');
+          if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+        }, 320);
+      }
+
+      $$('.open-service').forEach(btn => btn.addEventListener('click', () => openService(btn.dataset.service)));
+      modalClose.addEventListener('click', closeService);
+      $('#modalClose2').addEventListener('click', closeService);
+      modalBackdrop.addEventListener('click', closeService);
+
+      document.addEventListener('keydown', (e) => {
+        if (modal.classList.contains('hidden')) return;
+        if (e.key === 'Escape') { closeService(); return; }
+        if (e.key !== 'Tab') return;
+        const focusables = $$('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])', modalPanel)
+          .filter(el => !el.disabled && el.offsetParent !== null);
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      });
+
+      function selectTreatment(value) {
+        const select = $('#treatment');
+        if (!value) return;
+        select.value = value;
+        select.classList.remove('flash-ring');
+        void select.offsetWidth;
+        select.classList.add('flash-ring');
+        select.dispatchEvent(new Event('change'));
+      }
+
+      $('#modalBook').addEventListener('click', () => {
+        const s = activeService;
+        closeService();
+        if (s) setTimeout(() => selectTreatment(s.select), 350);
+        $('#booking').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      /* ---------- Before & After slider ---------- */
+      const CASES = [
+        {
+          number: '01',
+          treatment: 'Botox & Dysport',
+          title: 'Upper-face softening',
+          timeline: '14 days after treatment',
+          image: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1400&q=85',
+          alt: 'Close-up of a woman’s face illustrating smoother forehead and eye area after neuromodulator treatment',
+          details: [
+            ['Product', 'Dysport · 52 units'],
+            ['Areas', 'Forehead, glabella, crow’s feet'],
+            ['Provider', 'Dr. Elena Ruiz, MD']
+          ],
+          quote: '“I look like I’ve had eight hours of sleep—for the first time in years.”',
+          patient: 'Sofia, 38'
+        },
+        {
+          number: '02',
+          treatment: 'Dermal Fillers',
+          title: 'Lip & cheek balance',
+          timeline: '4 weeks after treatment',
+          image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1400&q=85',
+          alt: 'Portrait of a woman illustrating restored volume in the lips and cheeks',
+          details: [
+            ['Product', 'Hyaluronic acid · 1.2 mL'],
+            ['Areas', 'Lips, mid-face, tear troughs'],
+            ['Provider', 'Camila Ortega, NP']
+          ],
+          quote: '“Nobody has guessed I’ve had anything done. They just say I look radiant.”',
+          patient: 'Camille, 34'
+        },
+        {
+          number: '03',
+          treatment: 'Microneedling',
+          title: 'Texture & glow',
+          timeline: '12 weeks · 3 sessions',
+          image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1400&q=85',
+          alt: 'Close-up of a woman’s skin illustrating refined texture after microneedling',
+          details: [
+            ['Protocol', 'Microneedling + growth factors'],
+            ['Areas', 'Full face & neck'],
+            ['Provider', 'Dr. Elena Ruiz, MD']
+          ],
+          quote: '“My skin finally looks like skin—smooth, even, and alive.”',
+          patient: 'Daniela, 41'
+        }
+      ];
+
+      const slider = $('#baSlider');
+      const range = $('#baRange');
+      const afterImg = $('#baAfter');
+      const beforeImg = $('#baBefore');
+      const caseInfo = $('#caseInfo');
+      const caseTabs = $$('.case-tab');
+      const THUMB = 56;
+      let currentCase = 0;
+
+      function updateSlider() {
+        const width = slider.getBoundingClientRect().width || 1;
+        const center = (range.value / 100) * (width - THUMB) + THUMB / 2;
+        slider.style.setProperty('--pos', (center / width * 100) + '%');
+      }
+
+      range.addEventListener('input', updateSlider);
+      window.addEventListener('resize', updateSlider);
+
+      function renderCase(index, animate) {
+        const c = CASES[index];
+        const apply = () => {
+          afterImg.src = c.image;
+          beforeImg.src = c.image;
+          afterImg.alt = 'After: ' + c.alt;
+          beforeImg.alt = 'Before: ' + c.alt;
+          $('#caseNumber').textContent = c.number;
+          $('#caseTitle').textContent = c.title;
+          $('#caseTimeline').textContent = c.timeline;
+          $('#caseQuote').textContent = c.quote;
+          $('#casePatient').textContent = c.patient + ' · ' + c.treatment;
+          $('#caseDetails').innerHTML = c.details.map(d => (
+            '<div class="flex justify-between gap-6 py-4 text-sm"><dt class="label">' + d[0] + '</dt><dd class="text-right">' + d[1] + '</dd></div>'
+          )).join('');
+        };
+
+        caseTabs.forEach((tab, i) => {
+          tab.classList.toggle('is-active', i === index);
+          tab.setAttribute('aria-selected', String(i === index));
+        });
+
+        if (animate) {
+          caseInfo.style.opacity = '0';
+          slider.style.opacity = '0';
+          setTimeout(() => {
+            apply();
+            caseInfo.style.opacity = '1';
+            slider.style.opacity = '1';
+          }, 280);
+        } else {
+          apply();
+        }
+        currentCase = index;
+      }
+
+      slider.style.transition = 'opacity .28s ease';
+      caseTabs.forEach(tab => tab.addEventListener('click', () => {
+        const i = Number(tab.dataset.case);
+        if (i !== currentCase) renderCase(i, true);
+      }));
+
+      $('#caseBook').addEventListener('click', () => selectTreatment(CASES[currentCase].treatment));
+
+      CASES.forEach(c => { const img = new Image(); img.src = c.image; });
+      renderCase(0, false);
+      updateSlider();
+      window.addEventListener('load', updateSlider);
+
+      /* ---------- Reviews carousel ---------- */
+      const track = $('#reviewsTrack');
+      const cards = $$('#reviewsTrack > article');
+      const prevBtn = $('#reviewPrev');
+      const nextBtn = $('#reviewNext');
+      const dotsWrap = $('#reviewDots');
+      let index = 0;
+
+      const perView = () => (window.innerWidth >= 1024 ? 3 : window.innerWidth >= 768 ? 2 : 1);
+      const maxIndex = () => Math.max(0, cards.length - perView());
+      const step = () => {
+        const gap = parseFloat(getComputedStyle(track).columnGap) || 24;
+        return cards[0].getBoundingClientRect().width + gap;
+      };
+
+      function renderDots() {
+        const total = maxIndex() + 1;
+        if (dotsWrap.children.length !== total) {
+          dotsWrap.innerHTML = '';
+          for (let i = 0; i < total; i++) {
+            const dot = document.createElement('button');
+            dot.type = 'button';
+            dot.className = 'dot h-1 w-6 bg-cream/25';
+            dot.setAttribute('aria-label', 'Go to review page ' + (i + 1));
+            dot.addEventListener('click', () => { index = i; renderCarousel(); });
+            dotsWrap.appendChild(dot);
+          }
+        }
+        Array.from(dotsWrap.children).forEach((dot, i) => dot.classList.toggle('is-active', i === index));
+      }
+
+      function renderCarousel() {
+        index = Math.min(Math.max(index, 0), maxIndex());
+        track.style.transform = 'translate3d(' + (-index * step()) + 'px, 0, 0)';
+        prevBtn.disabled = index === 0;
+        nextBtn.disabled = index === maxIndex();
+        renderDots();
+      }
+
+      prevBtn.addEventListener('click', () => { index -= 1; renderCarousel(); });
+      nextBtn.addEventListener('click', () => { index += 1; renderCarousel(); });
+
+      let resizeTimer;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(renderCarousel, 120);
+      });
+
+      // Touch swipe
+      let startX = 0;
+      let startY = 0;
+      let swiping = false;
+      const viewport = $('#reviewsViewport');
+      viewport.addEventListener('touchstart', (e) => {
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+        swiping = true;
+      }, { passive: true });
+      viewport.addEventListener('touchend', (e) => {
+        if (!swiping) return;
+        swiping = false;
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+          index += dx < 0 ? 1 : -1;
+          renderCarousel();
+        }
+      }, { passive: true });
+
+      renderCarousel();
+
+      /* ---------- Booking form ---------- */
+      const form = $('#bookingForm');
+      const formWrap = $('#formWrap');
+      const successWrap = $('#bookingSuccess');
+      const submitBtn = $('#submitBtn');
+      const phoneInput = $('#phone');
+      const dateInput = $('#date');
+      let submitted = false;
+
+      // Min date = today (local time)
+      const now = new Date();
+      const pad = n => String(n).padStart(2, '0');
+      dateInput.min = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
+
+      phoneInput.addEventListener('input', () => {
+        let v = phoneInput.value.replace(/\D/g, '').slice(0, 10);
+        if (v.length > 6) v = '(' + v.slice(0, 3) + ') ' + v.slice(3, 6) + '-' + v.slice(6);
+        else if (v.length > 3) v = '(' + v.slice(0, 3) + ') ' + v.slice(3);
+        else if (v.length > 0) v = '(' + v;
+        phoneInput.value = v;
+      });
+
+      const validators = {
+        name: v => (v.trim().length >= 2 ? '' : 'Please enter your full name.'),
+        email: v => (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? '' : 'Please enter a valid email address.'),
+        phone: v => (v.replace(/\D/g, '').length === 10 ? '' : 'Please enter a 10-digit phone number.'),
+        treatment: v => (v ? '' : 'Please select a treatment.'),
+        date: v => {
+          if (!v) return 'Please choose a preferred date.';
+          const parts = v.split('-').map(Number);
+          const chosen = new Date(parts[0], parts[1] - 1, parts[2]);
+          const today = new Date();
+          today.setHours(0, 0, 0, 0);
+          if (chosen < today) return 'Please choose today or a future date.';
+          if (chosen.getDay() === 0 || chosen.getDay() === 1) return 'We are closed Sundays and Mondays. Please choose Tuesday – Saturday.';
+          return '';
+        },
+        consent: () => ($('#consent').checked ? '' : 'Please confirm that we may contact you.')
+      };
+
+      function validateField(name) {
+        const input = document.getElementById(name);
+        const message = validators[name](input.value);
+        const err = document.getElementById('err-' + name);
+        if (message) {
+          if (input.type !== 'checkbox') input.classList.add('input-error');
+          err.textContent = message;
+          err.classList.remove('hidden');
+        } else {
+          input.classList.remove('input-error');
+          err.classList.add('hidden');
+        }
+        return !message;
+      }
+
+      ['name', 'email', 'phone', 'treatment', 'date'].forEach(name => {
+        const el = document.getElementById(name);
+        el.addEventListener('blur', () => { if (submitted) validateField(name); });
+        el.addEventListener('input', () => { if (submitted) validateField(name); });
+        el.addEventListener('change', () => { if (submitted) validateField(name); });
+      });
+      $('#consent').addEventListener('change', () => { if (submitted) validateField('consent'); });
+
+      function formatDate(value) {
+        const parts = value.split('-').map(Number);
+        const d = new Date(parts[0], parts[1] - 1, parts[2]);
+        return d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+      }
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        submitted = true;
+        const names = ['name', 'email', 'phone', 'treatment', 'date', 'consent'];
+        let firstInvalid = null;
+        names.forEach(name => {
+          if (!validateField(name) && !firstInvalid) firstInvalid = document.getElementById(name);
+        });
+        if (firstInvalid) { firstInvalid.focus(); return; }
+
+        const original = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span>Submitting…</span>';
+
+        const selectedTime = $('input[name="time"]:checked');
+
+        setTimeout(() => {
+          $('#confirmName').textContent = $('#name').value.trim().split(' ')[0];
+          $('#confirmTreatment').textContent = $('#treatment').value;
+          $('#confirmDate').textContent = formatDate(dateInput.value);
+          $('#confirmTime').textContent = selectedTime ? selectedTime.value : 'Flexible';
+          $('#confirmEmail').textContent = $('#email').value.trim();
+
+          formWrap.classList.add('hidden');
+          successWrap.classList.remove('hidden');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = original;
+          successWrap.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 900);
+      });
+
+      $('#bookAnother').addEventListener('click', () => {
+        form.reset();
+        submitted = false;
+        $$('.field').forEach(f => f.classList.remove('input-error'));
+        $$('[id^="err-"]').forEach(p => p.classList.add('hidden'));
+        successWrap.classList.add('hidden');
+        formWrap.classList.remove('hidden');
+        $('#name').focus();
+      });
+
+      /* ---------- Footer year ---------- */
+      $('#year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
